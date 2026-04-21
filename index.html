@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Crop Price Predictor 🌾</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>🌾 Crop Price Prediction</h1>
+    <p>Predict crop price using Demand & Supply</p>
+
+    <div class="form">
+
+        <!-- Crop -->
+        <label>Crop</label>
+        <select id="crop">
+            <option>Rice</option>
+            <option>Wheat</option>
+            <option>Maize</option>
+            <option>Tomato</option>
+            <option>Onion</option>
+            <option>Potato</option>
+            <option>Banana</option>
+            <option>Mango</option>
+            <option>Cabbage</option>
+            <option>Carrot</option>
+            <option>Beans</option>
+            <option>Bringal</option>
+        </select>
+
+        <!-- Season -->
+        <label>Season</label>
+        <select id="season">
+            <option>Kharif</option>
+            <option>Rabi</option>
+            <option>Zaid</option>
+        </select>
+
+        <!-- Demand -->
+        <label>Demand</label>
+        <input type="number" id="demand" placeholder="Enter demand">
+
+        <!-- Supply -->
+        <label>Supply</label>
+        <input type="number" id="supply" placeholder="Enter supply">
+
+        <button onclick="predictPrice()">Predict Price</button>
+
+    </div>
+
+    <div class="result" id="result">
+        💰 Predicted Price: --
+    </div>
+    <canvas id="demandChart"></canvas>
+<canvas id="supplyChart"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
